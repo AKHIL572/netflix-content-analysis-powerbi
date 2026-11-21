@@ -1,4 +1,4 @@
-# Netflix Content Analysis and Power BI Dashboard
+# Netflix Content Strategy Analytics & Power BI Dashboard
 
 ## Project Overview
 
